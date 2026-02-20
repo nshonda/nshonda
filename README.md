@@ -54,5 +54,5 @@ I hold a **B.Sc. in Computer Science** from UEL (Londrina State University) and 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats-nshonda.vercel.app/api?username=nshonda&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-nshonda.vercel.app/api?username=nshonda&show_icons=true&theme=default&hide_border=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" />
 </p>
