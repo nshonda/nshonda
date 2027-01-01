@@ -15,7 +15,7 @@
 
 ---
 
-Full Stack Engineer with 10+ years of experience building web applications. I've worked across the full stack — from leading infrastructure migrations as a **CTO**, to building CI/CD pipelines that cut deployment time from 1 day to 2 hours, to crafting frontend interfaces with React and Vue.
+Full Stack Engineer with 10+ years of experience building web applications. I've worked across the full stack — from leading infrastructure migrations as a **CTO**, to building CI/CD pipelines that cut deployment time from 1 day to 2 hours, to crafting frontend interfaces with React and Vue. I also run my own systems on AWS and a home server, using Terraform, Ansible, Docker and GitHub Actions for infrastructure, tests and deploys.
 
 I hold a **B.Sc. in Computer Science** from UEL (Londrina State University) and am fluent in both Portuguese and English.
 
